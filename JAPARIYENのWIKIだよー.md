@@ -1,0 +1,2 @@
+Welcome to ようこそ japariyen ！
+
